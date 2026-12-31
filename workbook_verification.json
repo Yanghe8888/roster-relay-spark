@@ -1,0 +1,14 @@
+{
+  "file": "roster_review.xlsx",
+  "sha256": "df3b12eccd8982f0bcac983b876823d40ad188af94b9e4f0ce81c5220b139d02",
+  "rowsBySheet": {
+    "review_rows": 18,
+    "message_evidence": 38,
+    "status_totals": 6,
+    "read_first": 5
+  },
+  "dataCellsVerified": 728,
+  "formulasFound": 0,
+  "status": "PASS",
+  "corruptedWorkbookRejected": true
+}

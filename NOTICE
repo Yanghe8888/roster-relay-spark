@@ -1,0 +1,2 @@
+Roster Relay — original Apache-2.0 project and synthetic data.
+Uses the official Apache-2.0 SparkACEHarness and official Spark-X2.6 model, plus the pinned XHToken llama.cpp runtime, as separate dependencies. Third-party source, binaries and weights are not redistributed here. See README for attribution.
